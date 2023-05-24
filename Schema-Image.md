@@ -1,1 +1,1 @@
-![Empire-schema](https://res.cloudinary.com/dyep3uddk/image/upload/v1684880460/Empire_Barbershop_ulk28y.png)
+![Empire-schema](https://res.cloudinary.com/dyep3uddk/image/upload/v1684911471/Screenshot_2023-05-23_at_11.52.09_PM_loeuvi.png)
